@@ -1,0 +1,6 @@
+# 키페어·자격 증명은 절대 커밋하지 않는다
+*.pem
+*.ppk
+*.csv
+credentials
+.aws/
